@@ -1,6 +1,6 @@
 Building random stuff and contributing to open source sometimes.
 
-Small time contributor at [supermemory](https://github.com/supermemoryai/supermemory) and [Ardia](https://github.com/ardia-browser/ardia).
+Small time contributor at [supermemory](https://github.com/supermemoryai/supermemory), [Ardia](https://github.com/ardia-browser/ardia), [T3Code](github.com/pingdotgg/t3code) and many other.
 
 ### Things
 
